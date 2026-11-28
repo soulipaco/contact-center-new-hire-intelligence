@@ -5,7 +5,6 @@
   </picture>
 </p>
 
-<h1 align="center">Contact Center New-Hire Intelligence</h1>
 
 <h3 align="center">Shows contact-center leaders when each new-hire cohort becomes production-ready, from four governed tables on Databricks.</h3>
 <p align="center"><em>Every learning curve is read beside the volume behind it, and the repository, not a hand-built workspace, deploys all of it.</em></p>
