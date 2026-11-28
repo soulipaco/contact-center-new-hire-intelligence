@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="How four governed tables become a readiness system: validate and build, a medallion lakehouse, learning curves and forecasts, governed serving views, then the AI/BI dashboard, the Genie space and optional Action Intelligence">
+<rect width="1200" height="420" rx="16" fill="#f7f5f0"/>
+<rect x="27" y="40" width="210" height="112" rx="12" fill="#ffffff" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="132.0" y="70" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e2a32">Bring 4 tables</text>
+<text x="132.0" y="94" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">observations · assignments</text>
+<text x="132.0" y="112" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">targets · training classes</text>
+<text x="132.0" y="130" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">mapped to canonical contracts</text>
+<rect x="261" y="40" width="210" height="112" rx="12" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="366.0" y="70" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f5f8b">Validate and build</text>
+<text x="366.0" y="94" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">the CLI checks the mappings</text>
+<text x="366.0" y="112" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">and renders a reviewable</text>
+<text x="366.0" y="130" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">Databricks Asset Bundle</text>
+<rect x="495" y="40" width="210" height="112" rx="12" fill="#ffffff" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="600.0" y="70" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e2a32">Build the lakehouse</text>
+<text x="600.0" y="94" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">Bronze adapter, Silver SCD2,</text>
+<text x="600.0" y="112" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">Gold metrics, sigma bands</text>
+<text x="600.0" y="130" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">and volume reliability</text>
+<rect x="729" y="40" width="210" height="112" rx="12" fill="#ffffff" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="834.0" y="70" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e2a32">Fit and forecast</text>
+<text x="834.0" y="94" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">4 curve families per cohort</text>
+<text x="834.0" y="112" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">and KPI, winners in MLflow;</text>
+<text x="834.0" y="130" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">Prophet: 6 months, 80% band</text>
+<rect x="963" y="40" width="210" height="112" rx="12" fill="#ebe8f6" stroke="#6b5bb5" stroke-width="1.5"/>
+<text x="1068.0" y="70" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#6b5bb5">Publish governed views</text>
+<text x="1068.0" y="94" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">5 semantic views for Genie</text>
+<text x="1068.0" y="112" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">plus presentation views,</text>
+<text x="1068.0" y="130" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">fail-fast acceptance checks</text>
+<path d="M237,96.0 L257,96.0" stroke="#5b6670" stroke-width="1.8" fill="none"/>
+<path d="M257,96.0 l-8,-5 l0,10 z" fill="#5b6670"/>
+<path d="M471,96.0 L491,96.0" stroke="#5b6670" stroke-width="1.8" fill="none"/>
+<path d="M491,96.0 l-8,-5 l0,10 z" fill="#5b6670"/>
+<path d="M705,96.0 L725,96.0" stroke="#5b6670" stroke-width="1.8" fill="none"/>
+<path d="M725,96.0 l-8,-5 l0,10 z" fill="#5b6670"/>
+<path d="M939,96.0 L959,96.0" stroke="#5b6670" stroke-width="1.8" fill="none"/>
+<path d="M959,96.0 l-8,-5 l0,10 z" fill="#5b6670"/>
+<path d="M1068.0,152 L1068.0,228" stroke="#5b6670" stroke-width="1.8" fill="none"/>
+<path d="M600.0,228 L1068.0,228" stroke="#5b6670" stroke-width="1.8" fill="none"/>
+<path d="M600.0,228 L600.0,258" stroke="#5b6670" stroke-width="1.8" fill="none"/>
+<path d="M600.0,258 l-5,-8 l10,0 z" fill="#5b6670"/>
+<path d="M834.0,228 L834.0,258" stroke="#5b6670" stroke-width="1.8" fill="none"/>
+<path d="M834.0,258 l-5,-8 l10,0 z" fill="#5b6670"/>
+<path d="M1068.0,228 L1068.0,258" stroke="#5b6670" stroke-width="1.8" fill="none"/>
+<path d="M1068.0,258 l-5,-8 l10,0 z" fill="#5b6670"/>
+<rect x="495" y="262" width="210" height="96" rx="12" fill="#ffffff" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="600.0" y="292" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e2a32">AI/BI dashboard</text>
+<text x="600.0" y="316" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">9 pages over 16 datasets:</text>
+<text x="600.0" y="334" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">readiness, volume, control</text>
+<rect x="729" y="262" width="210" height="96" rx="12" fill="#ffffff" stroke="#d9d4c7" stroke-width="1.5"/>
+<text x="834.0" y="292" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e2a32">Genie space</text>
+<text x="834.0" y="316" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">5 tables, 12 benchmark</text>
+<text x="834.0" y="334" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">questions, plain-language Q&amp;A</text>
+<rect x="963" y="262" width="210" height="96" rx="12" fill="#ffffff" stroke="#6b5bb5" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1068.0" y="292" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e2a32">Action Intelligence</text>
+<text x="1068.0" y="316" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">optional: Genie research +</text>
+<text x="1068.0" y="334" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">playbook → action plan</text>
+<path d="M939,328.0 L959,328.0" stroke="#6b5bb5" stroke-width="1.8" fill="none"/>
+<path d="M959,328.0 l-8,-5 l0,10 z" fill="#6b5bb5"/>
+<rect x="27" y="262" width="444" height="96" rx="12" fill="#dde8f1"/><text x="47" y="292" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f5f8b">Gates on every push, in CI</text><text x="47" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">configuration validation · Genie and dashboard rebuild</text><text x="47" y="334" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6670">privacy scan · 5 artifact contract tests</text>
+<text x="600.0" y="398" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#5b6670">The repository is the source of truth: one bundle deploys the lakehouse, models, dashboard, Genie space and workflows.</text>
+</svg>
